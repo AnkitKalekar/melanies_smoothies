@@ -1,4 +1,4 @@
-definition_version: 2
+/* definition_version: 2
 entities:
   streamlit_app:
     type: streamlit
@@ -10,3 +10,8 @@ entities:
       - pyproject.toml
       - streamlit_app.py
       - .streamlit/config.toml
+*/
+
+# requirements.txt
+snowflake-snowpark-python
+streamlit
