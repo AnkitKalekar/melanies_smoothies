@@ -1,6 +1,6 @@
 # Import python packages
 import streamlit as st
-import os, Requests
+import os, requests
 from snowflake.snowpark.functions import col
 
 
